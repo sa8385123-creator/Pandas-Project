@@ -1,0 +1,12 @@
+Employee_ID,Name,Department,Age,Salary,Experience
+E001,Salman,IT,21,65000,2
+E002,Ali,HR,30,55000,6
+E003,Ahmed,Finance,28,,5
+E004,Usman,Sales,25,-500,3
+E004,Usman,Sales,25,-500,3
+E005,Bilal,IT,32,90000,8
+E006,Hamza,Finance,27,62000,4
+E007,Ahsan,HR,35,75000,10
+E008,Zain,Sales,24,48000,2
+E009,Farhan,,29,85000,7
+E010,Khurram,Finance,31,78000,9
